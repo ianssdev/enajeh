@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bastidores &amp; Galeria | Enajeh Entretenimento</title>
+  <meta name="description" content="Vídeos de bastidores em 9:16 e fotos de palcos e estruturas montadas pela Enajeh Entretenimento." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Barlow Condensed', 'sans-serif'],
+            script: ['Caveat', 'cursive'],
+          },
+          colors: {
+            obsidian: '#0b0b0c',
+            surface: '#121215',
+            surfaceElevated: '#18181d',
+            gold: {
+              DEFAULT: '#d6a928',
+              light: '#e8c14e',
+              dark: '#b08819',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f6;
+      overflow-x: hidden;
+    }
+
+    .tech-grid-bg {
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(214, 169, 40, 0.14), transparent 46%),
+        radial-gradient(circle at 14% 85%, rgba(214, 169, 40, 0.07), transparent 42%),
+        linear-gradient(to right, rgba(214, 169, 40, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 169, 40, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272e;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d6a928;
+    }
+  </style>
+  <link rel="stylesheet" href="styles/animacoes.css" />
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <header class="sticky top-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <a href="index.html#topo" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-obsidian transition-colors">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M5 11l14 4M19 11L5 15M9 21v-4h6v4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-2xl font-extrabold tracking-wider uppercase text-white block leading-none">
+            ENAJ<span class="text-gold">EH</span>
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-medium block mt-0.5 whitespace-nowrap">
+            Estruturas &amp; Produção de Eventos
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-zinc-300">
+        <a href="empresa.html" class="hover:text-gold transition-colors whitespace-nowrap">A Empresa</a>
+        <a href="servicos.html" class="hover:text-gold transition-colors whitespace-nowrap">Serviços</a>
+        <a href="bastidores.html" class="text-gold font-semibold whitespace-nowrap">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="hover:text-gold transition-colors whitespace-nowrap">Orçamento</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a
+          href="orcamento.html"
+          class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-lg transition-all shadow-lg shadow-gold/10 whitespace-nowrap"
+        >
+          <span>Pedir Orçamento</span>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-lg bg-surfaceElevated border border-white/10 text-zinc-200 hover:text-gold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-2.5 pb-4 space-y-1.5">
+      <a href="empresa.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">A Empresa</a>
+      <a href="servicos.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Serviços</a>
+      <a href="bastidores.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Bastidores &amp; Galeria</a>
+      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Orçamento</a>
+    </div>
+  </header>
+
+  <section id="topo" class="relative py-12 sm:py-16 bg-obsidian tech-grid-bg border-b border-white/10 overflow-hidden">
+    <img
+      src="assets/fotos/hero-bg.jpg"
+      onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='assets/fotos/hero-bg.jpeg';}"
+      alt=""
+      aria-hidden="true"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-40 mix-blend-lighten pointer-events-none select-none"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/70 to-obsidian/55 pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="font-script text-2xl sm:text-3xl text-gold block">Bastidores &amp; Galeria</span>
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold uppercase text-white mt-2 max-w-4xl leading-[1.02]">
+        Vídeos de campo e <span class="text-gold">estruturas prontas.</span>
+      </h1>
+      <p class="text-zinc-300 text-sm sm:text-base max-w-2xl mt-4 leading-relaxed">
+        Clique em qualquer vídeo ou foto para ampliar no modal.
+      </p>
+      <div class="mt-6 text-xs font-mono text-zinc-400 flex items-center gap-2">
+        <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+        <span>·</span>
+        <span class="text-gold">Bastidores &amp; Galeria</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vídeos 9:16 (sem botão central de play) -->
+  <section class="py-14 sm:py-20 bg-surface border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-script text-2xl sm:text-3xl text-gold block">Formato Vertical 9:16</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold uppercase text-white mt-1">
+          Bastidores da Montagem em Vídeo
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div
+          onclick="openMediaModal('Montagem de evento ao ar livre', 'Visão do espaço preparado para receber o público, com palco e área de cadeiras organizados.', 'assets/videos/vid1.mp4', 'video', '9:16')"
+          class="group cursor-pointer relative rounded-2xl overflow-hidden bg-obsidian border border-white/15 hover:border-gold transition-all shadow-xl"
+        >
+          <div class="aspect-[9/16] relative overflow-hidden bg-zinc-900">
+            <video src="assets/videos/vid1.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
+          </div>
+          <div class="px-4 py-4 border-t border-white/10">
+            <h3 class="text-white font-bold">Montagem ao ar livre</h3>
+            <p class="text-zinc-400 text-xs leading-relaxed mt-1">Palco e área do público preparados para o evento.</p>
+          </div>
+        </div>
+
+        <div
+          onclick="openMediaModal('Painel de LED em destaque', 'Registro da tela de LED em funcionamento, compondo a comunicação visual do evento.', 'assets/videos/vid2.mp4', 'video', '9:16')"
+          class="group cursor-pointer relative rounded-2xl overflow-hidden bg-obsidian border border-white/15 hover:border-gold transition-all shadow-xl"
+        >
+          <div class="aspect-[9/16] relative overflow-hidden bg-zinc-900">
+            <video src="assets/videos/vid2.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
+          </div>
+          <div class="px-4 py-4 border-t border-white/10">
+            <h3 class="text-white font-bold">Painel de LED</h3>
+            <p class="text-zinc-400 text-xs leading-relaxed mt-1">Comunicação visual em destaque no ambiente.</p>
+          </div>
+        </div>
+
+        <div
+          onclick="openMediaModal('Vista do local do evento', 'Uma vista panorâmica da cidade e da paisagem da região — o cenário onde as experiências acontecem.', 'assets/videos/vid3.mp4', 'video', '9:16')"
+          class="group cursor-pointer relative rounded-2xl overflow-hidden bg-obsidian border border-white/15 hover:border-gold transition-all shadow-xl"
+        >
+          <div class="aspect-[9/16] relative overflow-hidden bg-zinc-900">
+            <video src="assets/videos/vid3.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
+          </div>
+          <div class="px-4 py-4 border-t border-white/10">
+            <h3 class="text-white font-bold">O cenário do evento</h3>
+            <p class="text-zinc-400 text-xs leading-relaxed mt-1">Paisagem e contexto do local onde tudo acontece.</p>
+          </div>
+        </div>
+
+        <div
+          onclick="openMediaModal('Organização das estruturas', 'Treliças metálicas reunidas e organizadas para logística e preparação das montagens.', 'assets/videos/vid4.mp4', 'video', '9:16')"
+          class="group cursor-pointer relative rounded-2xl overflow-hidden bg-obsidian border border-white/15 hover:border-gold transition-all shadow-xl"
+        >
+          <div class="aspect-[9/16] relative overflow-hidden bg-zinc-900">
+            <video src="assets/videos/vid4.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
+          </div>
+          <div class="px-4 py-4 border-t border-white/10">
+            <h3 class="text-white font-bold">Logística de estruturas</h3>
+            <p class="text-zinc-400 text-xs leading-relaxed mt-1">Treliças organizadas para transporte e montagem.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Fotos -->
+  <section class="py-14 sm:py-20 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-script text-2xl sm:text-3xl text-gold block">Registro de Campo</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold uppercase text-white mt-1">
+          Palcos e estruturas em cena
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div
+          onclick="openMediaModal('Cobertura e treliças', 'Detalhe da estrutura metálica e da cobertura montada para o evento.', 'assets/fotos/estrutura-01.jpg', 'image', '3:4')"
+          class="group cursor-pointer rounded-2xl overflow-hidden bg-surface border border-white/10 hover:border-gold/50 transition-all"
+        >
+          <div class="aspect-[3/4] overflow-hidden relative bg-zinc-900">
+            <img
+              src="assets/fotos/estrutura-01.jpg"
+              onerror="this.src='https://placehold.co/600x800/18181d/d6a928?text=Estrutura+01'"
+              alt="Cobertura de evento com treliças metálicas"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+        </div>
+
+        <div
+          onclick="openMediaModal('Estrutura e fechamentos', 'Registro de palco coberto, treliças e fechamento lateral.', 'assets/fotos/estrutura-02.jpg', 'image', '3:4')"
+          class="group cursor-pointer rounded-2xl overflow-hidden bg-surface border border-white/10 hover:border-gold/50 transition-all"
+        >
+          <div class="aspect-[3/4] overflow-hidden relative bg-zinc-900">
+            <img
+              src="assets/fotos/estrutura-02.jpg"
+              onerror="this.src='https://placehold.co/600x800/18181d/d6a928?text=Estrutura+02'"
+              alt="Estrutura 02 Enajeh Entretenimento"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+        </div>
+
+        <div
+          onclick="openMediaModal('Palco montado', 'Visão frontal de palco com cobertura e estrutura metálica.', 'assets/fotos/estrutura-03.jpg', 'image', '3:4')"
+          class="group cursor-pointer rounded-2xl overflow-hidden bg-surface border border-white/10 hover:border-gold/50 transition-all"
+        >
+          <div class="aspect-[3/4] overflow-hidden relative bg-zinc-900">
+            <img
+              src="assets/fotos/estrutura-03.jpg"
+              onerror="this.src='https://placehold.co/600x800/18181d/d6a928?text=Estrutura+03'"
+              alt="Estrutura 03 Enajeh Entretenimento"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <span class="font-display text-2xl font-extrabold uppercase tracking-wider text-white">
+          ENAJ<span class="text-gold">EH</span> ENTRETENIMENTO
+        </span>
+        <p class="text-xs text-zinc-400 mt-1">
+          11 anos · Estruturas e produção de eventos em todo o Ceará.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+        <a href="empresa.html" class="text-zinc-300 hover:text-gold transition-colors">A Empresa</a>
+        <a href="servicos.html" class="text-zinc-300 hover:text-gold transition-colors">Serviços</a>
+        <a href="bastidores.html" class="text-zinc-300 hover:text-gold transition-colors">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="text-gold hover:text-gold-light transition-colors">Orçamento</a>
+        <span class="text-white/15">|</span>
+        <a href="https://www.instagram.com/enajeh.entretenimento/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-gold transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento." target="_blank" rel="noopener noreferrer" class="text-zinc-300 hover:text-gold transition-colors">
+          WhatsApp (85) 9804-8405
+        </a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-6 border-t border-white/5 text-center text-xs text-zinc-500">
+      © <span class="js-current-year">2026</span> Enajeh Entretenimento. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="media-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="relative w-full max-w-2xl bg-surface border border-white/15 rounded-2xl overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10">
+        <span id="modal-badge" class="text-xs font-mono uppercase text-gold">REGISTRO TÉCNICO</span>
+        <button onclick="closeMediaModal()" class="p-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-zinc-300 hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-5 flex flex-col items-center">
+        <div class="w-full max-h-[65vh] overflow-hidden rounded-xl bg-obsidian flex items-center justify-center">
+          <img id="modal-img" src="" alt="Visualização de bastidor" class="hidden max-h-[65vh] w-auto object-contain rounded-xl" />
+          <video id="modal-video" src="" controls autoplay playsinline class="hidden max-h-[65vh] w-auto object-contain rounded-xl bg-black"></video>
+        </div>
+        <div class="w-full mt-4 text-left">
+          <h3 id="modal-title" class="text-lg font-bold text-white"></h3>
+          <p id="modal-desc" class="text-sm text-zinc-400 mt-1"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.js-current-year').forEach(el => {
+      el.textContent = new Date().getFullYear();
+    });
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+
+    function openMediaModal(title, desc, mediaSrc, mediaType, aspect) {
+      const modal = document.getElementById('media-modal');
+      const modalImg = document.getElementById('modal-img');
+      const modalVideo = document.getElementById('modal-video');
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-desc').textContent = desc;
+      document.getElementById('modal-badge').textContent = aspect === '9:16'
+        ? 'BASTIDOR VERTICAL 9:16'
+        : 'REGISTRO DE ESTRUTURA 3:4';
+
+      if (mediaType === 'video') {
+        modalImg.classList.add('hidden');
+        modalImg.removeAttribute('src');
+        modalVideo.classList.remove('hidden');
+        modalVideo.src = mediaSrc;
+        modalVideo.play().catch(() => {});
+      } else {
+        modalVideo.pause();
+        modalVideo.classList.add('hidden');
+        modalVideo.removeAttribute('src');
+        modalImg.classList.remove('hidden');
+        modalImg.src = mediaSrc;
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeMediaModal() {
+      const modalVideo = document.getElementById('modal-video');
+      modalVideo.pause();
+      modalVideo.removeAttribute('src');
+      modalVideo.classList.add('hidden');
+      document.getElementById('media-modal').classList.add('hidden');
+    }
+
+    document.getElementById('media-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'media-modal') closeMediaModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMediaModal();
+    });
+  </script>
+  <script src="scripts/animacoes.js"></script>
+</body>
+</html>

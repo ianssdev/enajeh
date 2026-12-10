@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços &amp; Etapas | Enajeh Entretenimento</title>
+  <meta name="description" content="Etapas da montagem até a entrega e serviços técnicos da Enajeh Entretenimento em todo o Ceará." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Barlow Condensed', 'sans-serif'],
+            script: ['Caveat', 'cursive'],
+          },
+          colors: {
+            obsidian: '#0b0b0c',
+            surface: '#121215',
+            surfaceElevated: '#18181d',
+            gold: {
+              DEFAULT: '#d6a928',
+              light: '#e8c14e',
+              dark: '#b08819',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f6;
+      overflow-x: hidden;
+    }
+
+    .tech-grid-bg {
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(214, 169, 40, 0.14), transparent 46%),
+        radial-gradient(circle at 14% 85%, rgba(214, 169, 40, 0.07), transparent 42%),
+        linear-gradient(to right, rgba(214, 169, 40, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 169, 40, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272e;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d6a928;
+    }
+  </style>
+  <link rel="stylesheet" href="styles/animacoes.css" />
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <header class="sticky top-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <a href="index.html#topo" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-obsidian transition-colors">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M5 11l14 4M19 11L5 15M9 21v-4h6v4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-2xl font-extrabold tracking-wider uppercase text-white block leading-none">
+            ENAJ<span class="text-gold">EH</span>
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-medium block mt-0.5 whitespace-nowrap">
+            Estruturas &amp; Produção de Eventos
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-zinc-300">
+        <a href="empresa.html" class="hover:text-gold transition-colors whitespace-nowrap">A Empresa</a>
+        <a href="servicos.html" class="text-gold font-semibold whitespace-nowrap">Serviços</a>
+        <a href="bastidores.html" class="hover:text-gold transition-colors whitespace-nowrap">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="hover:text-gold transition-colors whitespace-nowrap">Orçamento</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a
+          href="orcamento.html"
+          class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-lg transition-all shadow-lg shadow-gold/10 whitespace-nowrap"
+        >
+          <span>Pedir Orçamento</span>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-lg bg-surfaceElevated border border-white/10 text-zinc-200 hover:text-gold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-2.5 pb-4 space-y-1.5">
+      <a href="empresa.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">A Empresa</a>
+      <a href="servicos.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Serviços</a>
+      <a href="bastidores.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Bastidores &amp; Galeria</a>
+      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Orçamento</a>
+    </div>
+  </header>
+
+  <section id="topo" class="relative py-12 sm:py-16 bg-obsidian tech-grid-bg border-b border-white/10 overflow-hidden">
+    <img
+      src="assets/fotos/hero-bg.jpg"
+      onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='assets/fotos/hero-bg.jpeg';}"
+      alt=""
+      aria-hidden="true"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-40 mix-blend-lighten pointer-events-none select-none"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/70 to-obsidian/55 pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="font-script text-2xl sm:text-3xl text-gold block">Serviços &amp; Execução</span>
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold uppercase text-white mt-2 max-w-4xl leading-[1.02]">
+        Montagem e infraestrutura <span class="text-gold">em todo o Ceará.</span>
+      </h1>
+      <p class="text-zinc-300 text-sm sm:text-base max-w-2xl mt-4 leading-relaxed">
+        Fluxo de execução em 4 etapas e frentes técnicas organizadas para atender cada evento sem excessos.
+      </p>
+      <div class="mt-6 text-xs font-mono text-zinc-400 flex items-center gap-2">
+        <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+        <span>·</span>
+        <span class="text-gold">Serviços</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Etapas -->
+  <section class="py-14 sm:py-20 bg-surface border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-script text-2xl sm:text-3xl text-gold block">Fluxo Operacional</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold uppercase text-white mt-2">
+          As 4 etapas da montagem até a entrega
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-obsidian border border-white/10 rounded-2xl p-6">
+          <span class="font-display text-4xl font-extrabold text-gold/90 block mb-4">01</span>
+          <h3 class="text-lg font-bold text-white mb-2">Planejamento e Logística</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Rider, planta baixa, acessos de carga e cronograma da equipe.
+          </p>
+        </div>
+
+        <div class="bg-obsidian border border-white/10 rounded-2xl p-6">
+          <span class="font-display text-4xl font-extrabold text-gold/90 block mb-4">02</span>
+          <h3 class="text-lg font-bold text-white mb-2">Montagem Estrutural</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Piso, treliças, cobertura, grades, fechamentos e camarins.
+          </p>
+        </div>
+
+        <div class="bg-obsidian border border-white/10 rounded-2xl p-6">
+          <span class="font-display text-4xl font-extrabold text-gold/90 block mb-4">03</span>
+          <h3 class="text-lg font-bold text-white mb-2">Energia, Som e LED</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Geradores, elétrica, sonorização, iluminação e calibração de LED.
+          </p>
+        </div>
+
+        <div class="bg-surfaceElevated border border-gold/40 rounded-2xl p-6">
+          <span class="font-display text-4xl font-extrabold text-gold block mb-4">04</span>
+          <h3 class="text-lg font-bold text-white mb-2">Entrega Antes da Abertura</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Vistoria geral, acabamento e estrutura liberada para o evento.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frentes Técnicas -->
+  <section class="py-14 sm:py-20 bg-obsidian border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-script text-2xl sm:text-3xl text-gold block">Soluções de Infraestrutura</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold uppercase text-white mt-2">
+          Serviços Técnicos
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">01 // Estrutura</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Estruturas, Treliças e Palcos</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Palcos praticáveis, torres de delay, pórticos, treliças e coberturas.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">02 // Perímetro</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Pisos, Fechamentos e Grades</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Delimitação de áreas, acessos, gradis, fechamentos e pisos.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">03 // Backstage</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Camarins e Áreas de Apoio</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Camarins, produção, bilheterias, apoio operacional e tendas.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">04 // Energia</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Geradores e Distribuição Elétrica</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Geradores, quadros de carga, aterramento e distribuição elétrica.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">05 // Áudio &amp; Luz</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Sonorização e Iluminação</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Sistemas de som, iluminação cênica e iluminação de serviço.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-white/10 rounded-2xl p-6">
+          <span class="text-xs font-mono text-gold uppercase">06 // Visual</span>
+          <h3 class="text-xl font-bold text-white mt-2 mb-2">Painéis de LED e Visual</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Painéis de LED para palco, comunicação visual e testes de sinal.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 bg-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-zinc-300 text-sm">Precisa montar um ou mais itens no seu evento no Ceará?</p>
+      <a href="orcamento.html" class="bg-gold hover:bg-gold-light text-obsidian font-bold text-sm px-6 py-3.5 rounded-xl transition-colors">
+        Ir para Orçamento →
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <span class="font-display text-2xl font-extrabold uppercase tracking-wider text-white">
+          ENAJ<span class="text-gold">EH</span> ENTRETENIMENTO
+        </span>
+        <p class="text-xs text-zinc-400 mt-1">
+          11 anos · Estruturas e produção de eventos em todo o Ceará.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+        <a href="empresa.html" class="text-zinc-300 hover:text-gold transition-colors">A Empresa</a>
+        <a href="servicos.html" class="text-zinc-300 hover:text-gold transition-colors">Serviços</a>
+        <a href="bastidores.html" class="text-zinc-300 hover:text-gold transition-colors">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="text-gold hover:text-gold-light transition-colors">Orçamento</a>
+        <span class="text-white/15">|</span>
+        <a href="https://www.instagram.com/enajeh.entretenimento/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-gold transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento." target="_blank" rel="noopener noreferrer" class="text-zinc-300 hover:text-gold transition-colors">
+          WhatsApp (85) 9804-8405
+        </a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-6 border-t border-white/5 text-center text-xs text-zinc-500">
+      © <span class="js-current-year">2026</span> Enajeh Entretenimento. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.js-current-year').forEach(el => {
+      el.textContent = new Date().getFullYear();
+    });
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+  </script>
+  <script src="scripts/animacoes.js"></script>
+</body>
+</html>

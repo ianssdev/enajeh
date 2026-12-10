@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enajeh Entretenimento | Estruturas e Produção de Eventos no Ceará</title>
+  <meta name="description" content="Enajeh Entretenimento: 11 anos de atuação em todo o Ceará com montagem de palcos, coberturas, treliças, camarins, som, luz, LED e geradores." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Barlow Condensed', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0b0b0c',
+            surface: '#121215',
+            surfaceElevated: '#18181d',
+            gold: {
+              DEFAULT: '#d6a928',
+              light: '#e8c14e',
+              dark: '#b08819',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f6;
+      overflow-x: hidden;
+    }
+
+    .tech-grid-bg {
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(214, 169, 40, 0.14), transparent 46%),
+        radial-gradient(circle at 14% 85%, rgba(214, 169, 40, 0.07), transparent 42%),
+        linear-gradient(to right, rgba(214, 169, 40, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 169, 40, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272e;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d6a928;
+    }
+
+    @keyframes heroSlideIn {
+      0% { opacity: 0.35; }
+      100% { opacity: 1; }
+    }
+
+    .hero-slide-anim {
+      animation: heroSlideIn 0.45s ease-out;
+    }
+
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.28); }
+      100% { transform: scale(1); }
+    }
+
+    .heart-pop {
+      animation: heartPop 0.28s ease-out;
+    }
+  </style>
+  <link rel="stylesheet" href="styles/animacoes.css" />
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <a href="index.html#topo" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-obsidian transition-colors">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M5 11l14 4M19 11L5 15M9 21v-4h6v4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-2xl font-extrabold tracking-wider uppercase text-white block leading-none">
+            ENAJ<span class="text-gold">EH</span>
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-medium block mt-0.5 whitespace-nowrap">
+            Estruturas &amp; Produção de Eventos
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-zinc-300">
+        <a href="empresa.html" class="hover:text-gold transition-colors whitespace-nowrap">A Empresa</a>
+        <a href="servicos.html" class="hover:text-gold transition-colors whitespace-nowrap">Serviços</a>
+        <a href="bastidores.html" class="hover:text-gold transition-colors whitespace-nowrap">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="hover:text-gold transition-colors whitespace-nowrap">Orçamento</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a
+          href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-lg transition-all shadow-lg shadow-gold/10 whitespace-nowrap"
+        >
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>Conversar com a Enajeh</span>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-lg bg-surfaceElevated border border-white/10 text-zinc-200 hover:text-gold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-2.5 pb-4 space-y-1.5">
+      <a href="empresa.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">A Empresa</a>
+      <a href="servicos.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Serviços</a>
+      <a href="bastidores.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Bastidores &amp; Galeria</a>
+      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Orçamento</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="topo" class="relative tech-grid-bg border-b border-white/10 overflow-hidden">
+    <img
+      src="assets/fotos/hero-bg.jpg"
+      alt=""
+      aria-hidden="true"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-20 mix-blend-luminosity pointer-events-none select-none"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian/85 via-obsidian/75 to-obsidian pointer-events-none"></div>
+    <div class="absolute -top-32 right-0 w-[520px] h-[520px] bg-gold/10 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surfaceElevated border border-gold/30 text-gold text-xs font-semibold uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+            11 anos · Todo o Ceará
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight text-white leading-[1.02]">
+            Do primeiro módulo à <span class="text-gold">estrutura pronta para o grande momento.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-zinc-300 max-w-2xl leading-relaxed">
+            A <strong class="text-white font-semibold">Enajeh Entretenimento</strong> atua em todo o Ceará na montagem de palcos, coberturas e estruturas para eventos — fundada por <strong class="text-white font-semibold">Hejane</strong> e <strong class="text-white font-semibold">Carlos Henrique</strong>.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a href="orcamento.html" class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-bold px-6 py-4 rounded-xl text-sm sm:text-base transition-all shadow-xl shadow-gold/15">
+              <span>Pedir um orçamento</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+              </svg>
+            </a>
+            <a href="bastidores.html" class="inline-flex items-center justify-center gap-2 bg-surfaceElevated hover:bg-white/10 text-white border border-white/15 font-semibold px-6 py-4 rounded-xl text-sm sm:text-base transition-all">
+              <span>Ver Bastidores &amp; Galeria</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+            <div><span class="font-display text-lg sm:text-2xl font-extrabold text-gold block">11 ANOS</span><span class="text-xs sm:text-sm text-zinc-400">De história e montagem</span></div>
+            <div><span class="font-display text-lg sm:text-2xl font-extrabold text-white block">ESTRUTURAS</span><span class="text-xs sm:text-sm text-zinc-400">Palcos, coberturas e apoio</span></div>
+            <div><span class="font-display text-lg sm:text-2xl font-extrabold text-white block">CEARÁ</span><span class="text-xs sm:text-sm text-zinc-400">Atuação estadual</span></div>
+          </div>
+        </div>
+
+        <!-- Carrossel em moldura -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="w-full max-w-[390px] rounded-[2.4rem] bg-[#141418] border-[3px] border-white/15 p-3 shadow-2xl">
+            <div class="rounded-[1.9rem] bg-surface border border-white/10 overflow-hidden">
+
+              <div class="px-3.5 py-2.5 flex items-center justify-between border-b border-white/10 bg-[#141418]/90">
+                <a href="https://www.instagram.com/enajeh.entretenimento/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
+                  <div class="w-8 h-8 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center text-gold font-display font-extrabold text-xs group-hover:bg-gold group-hover:text-obsidian transition-colors">
+                    EJ
+                  </div>
+                  <div class="leading-tight">
+                    <span class="text-xs font-semibold text-white group-hover:text-gold transition-colors block">enajeh.entretenimento</span>
+                    <span class="text-[10px] text-zinc-400 block">Bastidores &amp; Montagem</span>
+                  </div>
+                </a>
+                <span id="ig-slide-counter" class="text-[11px] font-mono text-zinc-400">1 / 3</span>
+              </div>
+
+              <div id="ig-photo-stage" class="aspect-[3/4] relative overflow-hidden bg-zinc-900 select-none">
+                <img
+                  id="hero-carousel-img"
+                  src="assets/fotos/estrutura-01.jpg"
+                  data-fallback="https://placehold.co/600x800/18181d/d6a928?text=Estrutura+01+Enajeh"
+                  alt="Estrutura de evento montada pela Enajeh Entretenimento"
+                  class="w-full h-full object-cover object-center hero-slide-anim"
+                />
+
+                <button type="button" id="ig-prev-btn" aria-label="Foto anterior" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/65 hover:bg-obsidian/90 text-white border border-white/15 flex items-center justify-center transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button type="button" id="ig-next-btn" aria-label="Próxima foto" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-obsidian/65 hover:bg-obsidian/90 text-white border border-white/15 flex items-center justify-center transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+
+              <div class="px-3.5 pt-2.5 pb-2 border-t border-white/10 bg-[#141418]">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-3.5">
+                    <button type="button" id="ig-like-btn" aria-label="Curtir" class="flex items-center gap-1 text-zinc-200 hover:text-rose-500 transition-colors">
+                      <svg id="ig-heart-icon" class="w-6 h-6 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                      </svg>
+                      <span id="ig-like-count" class="text-xs font-semibold text-zinc-300">148</span>
+                    </button>
+
+                    <button type="button" id="ig-comment-toggle-btn" aria-label="Comentários" class="flex items-center gap-1 text-zinc-200 hover:text-gold transition-colors">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                      </svg>
+                      <span id="ig-comment-count" class="text-xs font-semibold text-zinc-300">2</span>
+                    </button>
+
+                    <button type="button" id="ig-repost-btn" aria-label="Republicar" class="flex items-center gap-1 text-zinc-200 hover:text-gold transition-colors">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 1l4 4-4 4"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 11V9a4 4 0 014-4h14"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 23l-4-4 4-4"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 13v2a4 4 0 01-4 4H3"/>
+                      </svg>
+                      <span id="ig-repost-count" class="text-xs font-semibold text-zinc-300">19</span>
+                    </button>
+
+                    <button type="button" id="ig-share-btn" aria-label="Compartilhar" class="text-zinc-200 hover:text-gold transition-colors">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <button type="button" id="ig-save-btn" aria-label="Salvar" class="text-zinc-200 hover:text-gold transition-colors">
+                    <svg id="ig-save-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="flex items-center justify-center gap-1.5 mt-2">
+                  <button type="button" data-hero-idx="0" aria-label="Foto 1" class="hero-dot w-4 h-1.5 rounded-full bg-gold transition-all"></button>
+                  <button type="button" data-hero-idx="1" aria-label="Foto 2" class="hero-dot w-1.5 h-1.5 rounded-full bg-white/35 hover:bg-white/65 transition-all"></button>
+                  <button type="button" data-hero-idx="2" aria-label="Foto 3" class="hero-dot w-1.5 h-1.5 rounded-full bg-white/35 hover:bg-white/65 transition-all"></button>
+                </div>
+
+                <div id="ig-toast" class="hidden mt-2 text-[11px] text-gold font-medium"></div>
+
+                <div id="ig-comments-drawer" class="hidden mt-2.5 pt-2.5 border-t border-white/10 space-y-2">
+                  <div id="ig-comments-list" class="max-h-28 overflow-y-auto space-y-1.5 text-xs">
+                    <p class="text-zinc-300"><strong class="text-white">prod.rafael:</strong> Estrutura alinhada e pronta bem antes do horário.</p>
+                    <p class="text-zinc-300"><strong class="text-white">palco.tecnico:</strong> Acabamento limpo demais no pré-show.</p>
+                  </div>
+                  <form id="ig-comment-form" class="flex items-center gap-2 pt-1">
+                    <input
+                      type="text"
+                      id="ig-comment-input"
+                      placeholder="Comentar..."
+                      class="flex-1 bg-surfaceElevated border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-gold"
+                    />
+                    <button type="submit" class="text-xs font-semibold text-gold hover:text-gold-light px-2 py-1">
+                      Enviar
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESUMO POR PÁGINA ==================== -->
+  <section class="py-16 sm:py-20 bg-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="text-gold text-xs font-bold uppercase tracking-[0.2em]">Navegação Direta</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold uppercase text-white mt-2">
+          Cada assunto no seu lugar
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a href="empresa.html" class="rounded-2xl bg-obsidian border border-white/10 hover:border-gold/50 p-6 transition-all group flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono text-gold uppercase">empresa.html</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white mt-2 group-hover:text-gold transition-colors">A Empresa</h3>
+            <p class="text-sm text-zinc-400 mt-2">11 anos, história de Hejane e Carlos Henrique, missão, visão e diferenciais.</p>
+          </div>
+          <span class="text-xs font-semibold text-gold mt-5 inline-block">Abrir página →</span>
+        </a>
+
+        <a href="servicos.html" class="rounded-2xl bg-obsidian border border-white/10 hover:border-gold/50 p-6 transition-all group flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono text-gold uppercase">servicos.html</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white mt-2 group-hover:text-gold transition-colors">Serviços &amp; Etapas</h3>
+            <p class="text-sm text-zinc-400 mt-2">Etapas da montagem até a entrega e frentes técnicas para eventos.</p>
+          </div>
+          <span class="text-xs font-semibold text-gold mt-5 inline-block">Abrir página →</span>
+        </a>
+
+        <a href="bastidores.html" class="rounded-2xl bg-obsidian border border-white/10 hover:border-gold/50 p-6 transition-all group flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono text-gold uppercase">bastidores.html</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white mt-2 group-hover:text-gold transition-colors">Bastidores &amp; Galeria</h3>
+            <p class="text-sm text-zinc-400 mt-2">Vídeos verticais 9:16 do campo e fotos de palcos e estruturas prontas.</p>
+          </div>
+          <span class="text-xs font-semibold text-gold mt-5 inline-block">Abrir página →</span>
+        </a>
+
+        <a href="orcamento.html" class="rounded-2xl bg-obsidian border border-gold/40 hover:border-gold p-6 transition-all group flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono text-gold uppercase">orcamento.html</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white mt-2 group-hover:text-gold transition-colors">Orçamento</h3>
+            <p class="text-sm text-zinc-400 mt-2">Monte o pedido por estrutura e envie direto pelo WhatsApp.</p>
+          </div>
+          <span class="text-xs font-semibold text-gold mt-5 inline-block">Pedir orçamento →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <span class="font-display text-2xl font-extrabold uppercase tracking-wider text-white">
+          ENAJ<span class="text-gold">EH</span> ENTRETENIMENTO
+        </span>
+        <p class="text-xs text-zinc-400 mt-1">
+          11 anos · Estruturas e produção de eventos em todo o Ceará.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+        <a href="empresa.html" class="text-zinc-300 hover:text-gold transition-colors">A Empresa</a>
+        <a href="servicos.html" class="text-zinc-300 hover:text-gold transition-colors">Serviços</a>
+        <a href="bastidores.html" class="text-zinc-300 hover:text-gold transition-colors">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="text-gold hover:text-gold-light transition-colors">Orçamento</a>
+        <span class="text-white/15">|</span>
+        <a href="https://www.instagram.com/enajeh.entretenimento/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-gold transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento." target="_blank" rel="noopener noreferrer" class="text-zinc-300 hover:text-gold transition-colors">
+          WhatsApp (85) 9804-8405
+        </a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-6 border-t border-white/5 text-center text-xs text-zinc-500">
+      © <span class="js-current-year">2026</span> Enajeh Entretenimento. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.js-current-year').forEach(el => {
+      el.textContent = new Date().getFullYear();
+    });
+
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn?.addEventListener('click', () => mobileMenu?.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu?.classList.add('hidden'));
+    });
+
+    const heroSlides = [
+      {
+        src: 'assets/fotos/estrutura-01.jpg',
+        fallback: 'https://placehold.co/600x800/18181d/d6a928?text=Estrutura+01',
+        alt: 'Cobertura de evento com treliças metálicas'
+      },
+      {
+        src: 'assets/fotos/estrutura-02.jpg',
+        fallback: 'https://placehold.co/600x800/18181d/d6a928?text=Estrutura+02',
+        alt: 'Palco coberto e fechamento lateral'
+      },
+      {
+        src: 'assets/fotos/estrutura-03.jpg',
+        fallback: 'https://placehold.co/600x800/18181d/d6a928?text=Estrutura+03',
+        alt: 'Vista frontal de palco montado'
+      }
+    ];
+
+    const heroImg = document.getElementById('hero-carousel-img');
+    const heroDots = document.querySelectorAll('.hero-dot');
+    const slideCounter = document.getElementById('ig-slide-counter');
+    let heroIndex = 0;
+
+    heroImg?.addEventListener('error', () => {
+      const currentSlide = heroSlides[heroIndex];
+      if (currentSlide && heroImg.src !== currentSlide.fallback) {
+        heroImg.src = currentSlide.fallback;
+      }
+    });
+
+    function renderHeroSlide(idx) {
+      heroIndex = (idx + heroSlides.length) % heroSlides.length;
+      const slide = heroSlides[heroIndex];
+      if (!heroImg) return;
+      heroImg.classList.remove('hero-slide-anim');
+      void heroImg.offsetWidth;
+      heroImg.src = slide.src;
+      heroImg.alt = slide.alt;
+      heroImg.classList.add('hero-slide-anim');
+      if (slideCounter) slideCounter.textContent = `${heroIndex + 1} / ${heroSlides.length}`;
+      heroDots.forEach((dot) => {
+        const dotIdx = Number(dot.getAttribute('data-hero-idx'));
+        if (dotIdx === heroIndex) {
+          dot.classList.remove('w-1.5', 'bg-white/35', 'hover:bg-white/65');
+          dot.classList.add('w-4', 'bg-gold');
+        } else {
+          dot.classList.remove('w-4', 'bg-gold');
+          dot.classList.add('w-1.5', 'bg-white/35', 'hover:bg-white/65');
+        }
+      });
+    }
+
+    heroDots.forEach(dot => {
+      dot.addEventListener('click', () => renderHeroSlide(Number(dot.getAttribute('data-hero-idx'))));
+    });
+    document.getElementById('ig-prev-btn')?.addEventListener('click', () => renderHeroSlide(heroIndex - 1));
+    document.getElementById('ig-next-btn')?.addEventListener('click', () => renderHeroSlide(heroIndex + 1));
+
+    let igTimer = setInterval(() => renderHeroSlide(heroIndex + 1), 3600);
+    function resetIgTimer() {
+      clearInterval(igTimer);
+      igTimer = setInterval(() => renderHeroSlide(heroIndex + 1), 3600);
+    }
+    ['ig-prev-btn', 'ig-next-btn', ...heroDots].forEach(el => el?.addEventListener('click', resetIgTimer));
+
+    let liked = false, likes = 148, reposted = false, reposts = 19, saved = false;
+    const likeBtn = document.getElementById('ig-like-btn');
+    const heartIcon = document.getElementById('ig-heart-icon');
+    const likeCountEl = document.getElementById('ig-like-count');
+    const toastEl = document.getElementById('ig-toast');
+
+    function showIgToast(msg) {
+      if (!toastEl) return;
+      toastEl.textContent = msg;
+      toastEl.classList.remove('hidden');
+      clearTimeout(showIgToast._t);
+      showIgToast._t = setTimeout(() => toastEl.classList.add('hidden'), 2400);
+    }
+
+    function toggleLike(forceLike = false) {
+      if (forceLike && liked) {
+        heartIcon.classList.remove('heart-pop');
+        void heartIcon.offsetWidth;
+        heartIcon.classList.add('heart-pop');
+        return;
+      }
+      liked = forceLike ? true : !liked;
+      likes += liked ? 1 : -1;
+      likeCountEl.textContent = likes;
+      heartIcon.setAttribute('fill', liked ? '#f43f5e' : 'none');
+      heartIcon.setAttribute('stroke', liked ? '#f43f5e' : 'currentColor');
+      heartIcon.classList.remove('heart-pop');
+      void heartIcon.offsetWidth;
+      heartIcon.classList.add('heart-pop');
+    }
+
+    likeBtn?.addEventListener('click', () => toggleLike(false));
+    document.getElementById('ig-photo-stage')?.addEventListener('dblclick', () => toggleLike(true));
+
+    const commentDrawer = document.getElementById('ig-comments-drawer');
+    document.getElementById('ig-comment-toggle-btn')?.addEventListener('click', () => {
+      commentDrawer?.classList.toggle('hidden');
+      if (commentDrawer && !commentDrawer.classList.contains('hidden')) {
+        document.getElementById('ig-comment-input')?.focus();
+      }
+    });
+
+    document.getElementById('ig-comment-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('ig-comment-input');
+      const text = input?.value.trim();
+      if (!text) return;
+      const list = document.getElementById('ig-comments-list');
+      const p = document.createElement('p');
+      p.className = 'text-zinc-300';
+      p.innerHTML = `<strong class="text-white">você:</strong> `;
+      p.appendChild(document.createTextNode(text));
+      list?.appendChild(p);
+      if (list) list.scrollTop = list.scrollHeight;
+      const countEl = document.getElementById('ig-comment-count');
+      if (countEl) countEl.textContent = Number(countEl.textContent) + 1;
+      input.value = '';
+    });
+
+    document.getElementById('ig-repost-btn')?.addEventListener('click', () => {
+      reposted = !reposted;
+      reposts += reposted ? 1 : -1;
+      document.getElementById('ig-repost-count').textContent = reposts;
+      document.querySelector('#ig-repost-btn svg')?.classList.toggle('text-gold', reposted);
+      showIgToast(reposted ? 'Republicado no feed!' : 'Republicação removida.');
+    });
+
+    document.getElementById('ig-share-btn')?.addEventListener('click', () => {
+      navigator.clipboard?.writeText(window.location.href).catch(() => {});
+      showIgToast('Link copiado para compartilhar!');
+    });
+
+    document.getElementById('ig-save-btn')?.addEventListener('click', () => {
+      saved = !saved;
+      const saveIcon = document.getElementById('ig-save-icon');
+      saveIcon?.setAttribute('fill', saved ? '#d6a928' : 'none');
+      saveIcon?.setAttribute('stroke', saved ? '#d6a928' : 'currentColor');
+      showIgToast(saved ? 'Salvo nos favoritos!' : 'Removido dos salvos.');
+    });
+  </script>
+  <script src="scripts/animacoes.js"></script>
+</body>
+</html>

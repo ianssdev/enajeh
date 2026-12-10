@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orçamento | Enajeh Entretenimento</title>
+  <meta name="description" content="Solicite orçamento de estruturas, palcos, coberturas, camarins, som, luz, LED e geradores em todo o Ceará." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Barlow Condensed', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0b0b0c',
+            surface: '#121215',
+            surfaceElevated: '#18181d',
+            gold: {
+              DEFAULT: '#d6a928',
+              light: '#e8c14e',
+              dark: '#b08819',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f6;
+      overflow-x: hidden;
+    }
+
+    .tech-grid-bg {
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(214, 169, 40, 0.14), transparent 46%),
+        radial-gradient(circle at 14% 85%, rgba(214, 169, 40, 0.07), transparent 42%),
+        linear-gradient(to right, rgba(214, 169, 40, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 169, 40, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272e;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d6a928;
+    }
+  </style>
+  <link rel="stylesheet" href="styles/animacoes.css" />
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <header class="sticky top-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <a href="index.html#topo" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-obsidian transition-colors">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M5 11l14 4M19 11L5 15M9 21v-4h6v4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-2xl font-extrabold tracking-wider uppercase text-white block leading-none">
+            ENAJ<span class="text-gold">EH</span>
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-medium block mt-0.5 whitespace-nowrap">
+            Estruturas &amp; Produção de Eventos
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-zinc-300">
+        <a href="empresa.html" class="hover:text-gold transition-colors whitespace-nowrap">A Empresa</a>
+        <a href="servicos.html" class="hover:text-gold transition-colors whitespace-nowrap">Serviços</a>
+        <a href="bastidores.html" class="hover:text-gold transition-colors whitespace-nowrap">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="text-gold font-semibold whitespace-nowrap">Orçamento</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a
+          href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-lg transition-all shadow-lg shadow-gold/10 whitespace-nowrap"
+        >
+          <span>WhatsApp Direto</span>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-lg bg-surfaceElevated border border-white/10 text-zinc-200 hover:text-gold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-2.5 pb-4 space-y-1.5">
+      <a href="empresa.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">A Empresa</a>
+      <a href="servicos.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Serviços</a>
+      <a href="bastidores.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Bastidores &amp; Galeria</a>
+      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Orçamento</a>
+    </div>
+  </header>
+
+  <section id="topo" class="py-12 sm:py-16 bg-obsidian tech-grid-bg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-gold text-xs font-bold uppercase tracking-[0.2em]">Atendimento Direto</span>
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold uppercase text-white mt-2 max-w-4xl leading-[1.02]">
+        Pedir um <span class="text-gold">orçamento.</span>
+      </h1>
+      <p class="text-zinc-300 text-sm sm:text-base max-w-2xl mt-4 leading-relaxed">
+        Atendimento em todo o Ceará. Preencha os dados do evento e gere o resumo para WhatsApp (<strong class="text-white">(85) 9804-8405</strong>).
+      </p>
+      <div class="mt-6 text-xs font-mono text-zinc-400 flex items-center gap-2">
+        <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+        <span>·</span>
+        <span class="text-gold">Orçamento</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-20 bg-surface">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-obsidian border border-white/15 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl">
+        <form id="quote-form" class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Seu Nome / Produtora ou Órgão *
+              </label>
+              <input
+                type="text"
+                id="client-name"
+                required
+                placeholder="Ex: João Silva / Produtora Eventos"
+                class="w-full px-4 py-3.5 rounded-xl bg-surfaceElevated border border-white/15 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-gold transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="event-type" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Tipo de Evento *
+              </label>
+              <select
+                id="event-type"
+                class="w-full px-4 py-3.5 rounded-xl bg-surfaceElevated border border-white/15 text-white text-sm focus:outline-none focus:border-gold transition-colors"
+              >
+                <option value="Show / Festival">Show / Festival</option>
+                <option value="Evento Municipal / Prefeitura">Evento Municipal / Prefeitura</option>
+                <option value="Evento Corporativo / Feira">Evento Corporativo / Feira</option>
+                <option value="Evento Religioso / Cultural">Evento Religioso / Cultural</option>
+                <option value="Outro Formato">Outro Formato</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="event-date" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Data Prevista do Evento *
+              </label>
+              <input
+                type="date"
+                id="event-date"
+                required
+                class="w-full px-4 py-3.5 rounded-xl bg-surfaceElevated border border-white/15 text-white text-sm focus:outline-none focus:border-gold transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="event-city" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Cidade / Local de Montagem (CE) *
+              </label>
+              <input
+                type="text"
+                id="event-city"
+                required
+                placeholder="Ex: Fortaleza - CE / Praça Central"
+                class="w-full px-4 py-3.5 rounded-xl bg-surfaceElevated border border-white/15 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-gold transition-colors"
+              />
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-3">
+              Estruturas &amp; Serviços Necessários (Marque um ou mais)
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Palco / Treliças / Cobertura" class="w-4 h-4 accent-[#d6a928] rounded" checked />
+                <span class="text-sm text-zinc-200">Palco, Treliças e Cobertura</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Pisos, Fechamentos e Grades" class="w-4 h-4 accent-[#d6a928] rounded" />
+                <span class="text-sm text-zinc-200">Pisos, Fechamentos e Grades</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Camarins e Áreas de Apoio" class="w-4 h-4 accent-[#d6a928] rounded" />
+                <span class="text-sm text-zinc-200">Camarins e Áreas de Apoio</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Geradores e Distribuição Elétrica" class="w-4 h-4 accent-[#d6a928] rounded" />
+                <span class="text-sm text-zinc-200">Geradores e Elétrica</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Sonorização e Iluminação" class="w-4 h-4 accent-[#d6a928] rounded" />
+                <span class="text-sm text-zinc-200">Sonorização e Iluminação</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-3.5 rounded-xl bg-surfaceElevated border border-white/10 hover:border-gold/40 cursor-pointer transition-colors">
+                <input type="checkbox" name="structures" value="Painéis de LED" class="w-4 h-4 accent-[#d6a928] rounded" />
+                <span class="text-sm text-zinc-200">Painéis de LED</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label for="event-notes" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              Detalhes Técnicos / Dimensões / Prazo de Montagem (Opcional)
+            </label>
+            <textarea
+              id="event-notes"
+              rows="3"
+              placeholder="Ex: Palco 12x10m, 2 camarins climatizados, montagem iniciando 48h antes..."
+              class="w-full px-4 py-3 rounded-xl bg-surfaceElevated border border-white/15 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-gold transition-colors"
+            ></textarea>
+          </div>
+
+          <div id="form-feedback" class="hidden p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm"></div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button
+              type="submit"
+              class="flex-1 inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-obsidian font-bold py-4 px-6 rounded-xl text-sm sm:text-base transition-all shadow-lg shadow-gold/15"
+            >
+              <span>Enviar Pedido pelo WhatsApp</span>
+            </button>
+
+            <button
+              type="button"
+              id="copy-quote-btn"
+              class="inline-flex items-center justify-center gap-2 bg-surfaceElevated hover:bg-white/10 text-zinc-200 border border-white/15 font-semibold py-4 px-5 rounded-xl text-sm transition-colors"
+            >
+              <span>Copiar Resumo Técnico</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <span class="font-display text-2xl font-extrabold uppercase tracking-wider text-white">
+          ENAJ<span class="text-gold">EH</span> ENTRETENIMENTO
+        </span>
+        <p class="text-xs text-zinc-400 mt-1">
+          11 anos · Estruturas e produção de eventos em todo o Ceará.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+        <a href="empresa.html" class="text-zinc-300 hover:text-gold transition-colors">A Empresa</a>
+        <a href="servicos.html" class="text-zinc-300 hover:text-gold transition-colors">Serviços</a>
+        <a href="bastidores.html" class="text-zinc-300 hover:text-gold transition-colors">Bastidores &amp; Galeria</a>
+        <a href="orcamento.html" class="text-gold hover:text-gold-light transition-colors">Orçamento</a>
+        <span class="text-white/15">|</span>
+        <a href="https://www.instagram.com/enajeh.entretenimento/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-gold transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/558598048405?text=Ol%C3%A1%2C%20Enajeh!%20Gostaria%20de%20cotar%20montagem%20e%20estrutura%20para%20um%20evento." target="_blank" rel="noopener noreferrer" class="text-zinc-300 hover:text-gold transition-colors">
+          WhatsApp (85) 9804-8405
+        </a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-6 border-t border-white/5 text-center text-xs text-zinc-500">
+      © <span class="js-current-year">2026</span> Enajeh Entretenimento. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.js-current-year').forEach(el => {
+      el.textContent = new Date().getFullYear();
+    });
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+
+    function buildQuoteMessage() {
+      const name = document.getElementById('client-name').value.trim() || 'Não informado';
+      const type = document.getElementById('event-type').value;
+      const dateRaw = document.getElementById('event-date').value;
+      const city = document.getElementById('event-city').value.trim() || 'Não informada';
+      const notes = document.getElementById('event-notes').value.trim();
+
+      let formattedDate = 'A definir';
+      if (dateRaw) {
+        const parts = dateRaw.split('-');
+        formattedDate = `${parts[2]}/${parts[1]}/${parts[0]}`;
+      }
+
+      const checkedBoxes = Array.from(document.querySelectorAll('input[name="structures"]:checked'))
+        .map(cb => `• ${cb.value}`);
+      const structuresText = checkedBoxes.length > 0
+        ? checkedBoxes.join('\n')
+        : '• A definir com a equipe técnica';
+
+      return (
+        `*SOLICITAÇÃO DE ORÇAMENTO TÉCNICO — ENAJEH*\n\n` +
+        `*Solicitante:* ${name}\n` +
+        `*Tipo de Evento:* ${type}\n` +
+        `*Data:* ${formattedDate}\n` +
+        `*Cidade / Local (CE):* ${city}\n\n` +
+        `*Estruturas Solicitadas:*\n${structuresText}\n\n` +
+        (notes ? `*Observações Técnicas:* ${notes}\n` : '')
+      );
+    }
+
+    function showFeedback(msg) {
+      const box = document.getElementById('form-feedback');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      setTimeout(() => box.classList.add('hidden'), 5000);
+    }
+
+    document.getElementById('quote-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const message = buildQuoteMessage();
+      const whatsappNumber = '558598048405';
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      showFeedback('Resumo técnico gerado! Abrindo conversa no WhatsApp...');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('copy-quote-btn').addEventListener('click', () => {
+      const message = buildQuoteMessage();
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = message;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      try {
+        document.execCommand('copy');
+        showFeedback('Resumo técnico copiado! Agora você pode colar no WhatsApp ou e-mail.');
+      } catch (err) {
+        showFeedback('Não foi possível copiar automaticamente. Use o botão de envio pelo WhatsApp.');
+      }
+      document.body.removeChild(tempTextArea);
+    });
+  </script>
+  <script src="scripts/animacoes.js"></script>
+</body>
+</html>

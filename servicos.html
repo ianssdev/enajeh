@@ -76,11 +76,13 @@
 
       <a href="index.html#topo" class="flex items-center gap-3 group shrink-0">
         <div class="w-12 h-12 shrink-0 flex items-center justify-center">
-  <img src="assets/fotos/logo.png" alt="Enajeh Empreendimentos e Serviços" width="48" height="48" class="w-12 h-12 object-contain"
-
+          <img
+            src="assets/fotos/logo.png"
+            alt="Enajeh Empreendimentos e Serviços"
+            width="48"
+            height="48"
+            class="w-12 h-12 object-contain"
             onerror="if(!this.dataset.triedAssets){this.dataset.triedAssets='1';this.src='logo.png';}else{this.onerror=null;this.src='assets/fotos/logo-enajeh.svg';}"
-            alt="Logo Enajeh Entretenimento"
-            class="w-full h-full object-cover"
           />
         </div>
         <div>
@@ -94,8 +96,8 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-zinc-300">
-        <a href="servicos.html" class="hover:text-gold transition-colors whitespace-nowrap">Serviços</a>
-        <a href="bastidores.html" class="text-gold font-semibold whitespace-nowrap">Bastidores &amp; Galeria</a>
+        <a href="servicos.html" class="text-gold font-semibold whitespace-nowrap">Serviços</a>
+        <a href="bastidores.html" class="hover:text-gold transition-colors whitespace-nowrap">Bastidores &amp; Galeria</a>
         <a href="empresa.html" class="hover:text-gold transition-colors whitespace-nowrap">A Empresa</a>
         <a href="orcamento.html" class="hover:text-gold transition-colors whitespace-nowrap">Orçamento</a>
       </nav>
@@ -120,7 +122,7 @@
       <a href="empresa.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">A Empresa</a>
       <a href="servicos.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Serviços</a>
       <a href="bastidores.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Bastidores &amp; Galeria</a>
-      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-gold bg-gold/10 font-semibold">Orçamento</a>
+      <a href="orcamento.html" class="mobile-nav-link block py-2 px-3 rounded-lg text-zinc-200 hover:bg-white/5 hover:text-gold font-medium">Orçamento</a>
     </div>
   </header>
 
@@ -206,53 +208,83 @@
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">01 // Estrutura</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Estruturas, Treliças e Palcos</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Palcos praticáveis, torres de delay, pórticos, treliças e coberturas.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/estrutura-01.jpg" alt="Flyer Enajeh Estruturas e Palcos" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">01 // Estrutura</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Estruturas, Treliças e Palcos</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Palcos praticáveis, torres de delay, pórticos, treliças e coberturas.
+            </p>
+          </div>
+        </article>
 
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">02 // Perímetro</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Pisos, Fechamentos e Grades</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Delimitação de áreas, acessos, gradis, fechamentos e pisos.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/pisos.jpg" alt="Flyer Enajeh Pisos e Grades" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">02 // Perímetro</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Pisos, Fechamentos e Grades</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Delimitação de áreas, acessos, gradis, fechamentos e pisos.
+            </p>
+          </div>
+        </article>
 
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">03 // Backstage</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Camarins e Áreas de Apoio</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Camarins, produção, bilheterias, apoio operacional e tendas.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/stands.jpg" alt="Flyer Enajeh Stands e Backstage" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">03 // Backstage</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Camarins e Áreas de Apoio</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Camarins, produção, bilheterias, apoio operacional e tendas.
+            </p>
+          </div>
+        </article>
 
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">04 // Energia</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Geradores e Distribuição Elétrica</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Geradores, quadros de carga, aterramento e distribuição elétrica.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/geradores.jpg" alt="Flyer Enajeh Geradores e Distribuição" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">04 // Energia</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Geradores e Distribuição Elétrica</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Geradores, quadros de carga, aterramento e distribuição elétrica.
+            </p>
+          </div>
+        </article>
 
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">05 // Áudio &amp; Luz</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Sonorização e Iluminação</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Sistemas de som, iluminação cênica e iluminação de serviço.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/audio.jpg" alt="Flyer Enajeh Áudio e Iluminação" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">05 // Áudio &amp; Luz</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Sonorização e Iluminação</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Sistemas de som, iluminação cênica e iluminação de serviço.
+            </p>
+          </div>
+        </article>
 
-        <div class="bg-surface border border-white/10 rounded-2xl p-6">
-          <span class="text-xs font-mono text-gold uppercase">06 // Visual</span>
-          <h3 class="text-xl font-bold text-white mt-2 mb-2">Painéis de LED e Visual</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Painéis de LED para palco, comunicação visual e testes de sinal.
-          </p>
-        </div>
+        <article class="bg-surface border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+          <div class="aspect-[9/16] max-h-96 w-full bg-obsidian overflow-hidden">
+            <img src="assets/fotos/painel.jpg" alt="Flyer Enajeh Painéis e Visual" class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-mono text-gold uppercase">06 // Visual</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-2">Painéis de LED e Visual</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Painéis de LED para palco, comunicação visual e testes de sinal.
+            </p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
